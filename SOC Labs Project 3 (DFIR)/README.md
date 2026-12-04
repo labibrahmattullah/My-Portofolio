@@ -104,9 +104,9 @@ Every claim in this repository is tagged with one of three tiers so that confirm
 
 | Tier | Meaning | Items in this project |
 |---|---|---|
-| ✅ **Validated / Confirmed Evidence** | Directly evidenced by a capture and central to the investigation storyline | Event ID `4688`; Event ID `4698`; PowerShell operational context; Wazuh Rule `60228`; KAPE acquisition; point-in-time Scheduled Task removal |
-| 🔍 **Hunting Baseline / Triage Workload** | Real tool output that has **not** been reduced to confirmed findings | Chainsaw's `15,274` detections across `14,629` documents |
-| ⚠️ **Not Evidenced / Scope Limitation** | Not identified in the collected scope, or documented without a dedicated capture | Credential Access, Privilege Escalation, Lateral Movement, Data Exfiltration; containment procedure (no dedicated capture); encoded PowerShell and firewall modification without dedicated standalone Wazuh alerts |
+|  **Validated / Confirmed Evidence** | Directly evidenced by a capture and central to the investigation storyline | Event ID `4688`; Event ID `4698`; PowerShell operational context; Wazuh Rule `60228`; KAPE acquisition; point-in-time Scheduled Task removal |
+|  **Hunting Baseline / Triage Workload** | Real tool output that has **not** been reduced to confirmed findings | Chainsaw's `15,274` detections across `14,629` documents |
+|  **Not Evidenced / Scope Limitation** | Not identified in the collected scope, or documented without a dedicated capture | Credential Access, Privilege Escalation, Lateral Movement, Data Exfiltration; containment procedure (no dedicated capture); encoded PowerShell and firewall modification without dedicated standalone Wazuh alerts |
 
 > **Reading "not evidenced":** it means the activity was not identified in the collected evidence and investigation scope. It does **not** prove the activity was impossible or absent outside that scope.
 
